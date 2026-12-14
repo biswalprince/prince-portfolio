@@ -29,7 +29,7 @@ function App() {
 
         <p className="hero-text">
           I'm Prince Kumar Biswal, a CSE student interested in
-          backend development, cloud infrastructure and AI engineering.
+          backend development and AI engineering.
         </p>
 
         <div className="hero-buttons">
