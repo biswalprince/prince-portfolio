@@ -151,44 +151,9 @@ function App() {
             </div>
           </article>
 
-          {/* CUDA */}
           <article className="project-card">
             <div className="project-top">
               <span className="project-number">03</span>
-              <span className="project-status learning">
-                LEARNING
-              </span>
-            </div>
-
-            <h3>CUDA / GPU Learning</h3>
-
-            <p>
-              Hands-on exploration of GPU programming, parallel
-              computing, CUDA kernels, GPU memory and performance
-              optimization.
-            </p>
-
-            <div className="tech-stack">
-              <span>CUDA</span>
-              <span>C/C++</span>
-              <span>NVIDIA</span>
-              <span>GPU</span>
-            </div>
-
-            <div className="project-links">
-              <a
-                href="https://github.com/biswalprince"
-                target="_blank"
-                rel="noreferrer"
-              >
-                GitHub
-              </a>
-            </div>
-          </article>
-
-          <article className="project-card">
-            <div className="project-top">
-              <span className="project-number">04</span>
               <span className="project-status">LIVE</span>
             </div>
 
