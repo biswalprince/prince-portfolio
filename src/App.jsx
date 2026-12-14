@@ -34,7 +34,7 @@ function App() {
 
         <div className="hero-buttons">
           <a href="#projects" className="primary-btn">
-            View Projects →
+            View Projects
           </a>
 
           <a
@@ -43,7 +43,7 @@ function App() {
   rel="noreferrer"
   className="secondary-btn"
 >
-  GitHub ↗
+  GitHub
 </a>
 
 <a
@@ -52,7 +52,7 @@ function App() {
   rel="noreferrer"
   className="secondary-btn"
 >
-  Resume ↓
+  Resume
 </a>
         </div>
       </section>
@@ -65,8 +65,7 @@ function App() {
 
         <p>
           I enjoy building practical software and learning how systems
-          work behind the scenes. Currently exploring Django, Docker,
-          cloud infrastructure, AI and GPU programming.
+          work behind the scenes.
         </p>
       </section>
 
@@ -107,7 +106,7 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub ↗
+                GitHub
               </a>
 
               <a
@@ -115,39 +114,39 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                Live Demo ↗
+                Live Demo
               </a>
             </div>
           </article>
 
-          {/* Django Bookmarks */}
+          {/* Can My PC Run It? */}
           <article className="project-card">
             <div className="project-top">
               <span className="project-number">02</span>
             </div>
 
-            <h3>Django Bookmarks</h3>
+            <h3>Can My PC Run It?</h3>
 
             <p>
-              Social image-bookmarking platform with Google OAuth,
-              profiles, activity feeds, infinite scrolling and
-              Redis-based ranking.
+              Estimates FPS ranges for four games using GPU benchmarks.
+              For GTA 6, it projects performance from similar games
+              and flags the uncertainty.
             </p>
 
             <div className="tech-stack">
-              <span>Django</span>
-              <span>Redis</span>
-              <span>Docker</span>
-              <span>OAuth</span>
+              <span>Next.js</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Tailwind CSS</span>
             </div>
 
             <div className="project-links">
               <a
-                href="https://github.com/biswalprince/django-bookmarks"
+                href="https://github.com/biswalprince/can-my-pc-run-gta6"
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub ↗
+                GitHub
               </a>
             </div>
           </article>
@@ -182,11 +181,37 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub ↗
+                GitHub
               </a>
             </div>
           </article>
 
+          <article className="project-card">
+            <div className="project-top">
+              <span className="project-number">04</span>
+              <span className="project-status">LIVE</span>
+            </div>
+
+            <h3>Draft Club</h3>
+            <p>
+              Draft a starting XI from 17 seasons of European football.
+              Compete in rooms for 2–8 managers, build a squad solo,
+              or face up to five computer-controlled clubs in a tournament.
+            </p>
+
+            <div className="tech-stack">
+              <span>Multiplayer</span>
+              <span>Solo Draft</span>
+              <span>Bot Tournaments</span>
+              <span>Ratings Quiz</span>
+            </div>
+
+            <div className="project-links">
+              <a href="https://clubhouse-rose.vercel.app/" target="_blank" rel="noreferrer">
+                Play Game
+              </a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -304,7 +329,7 @@ function App() {
         <div className="contact-links">
 
           <a href="mailto:biswalprince1@gmail.com">
-            Email ↗
+            Email
           </a>
 
           <a
@@ -312,7 +337,7 @@ function App() {
             target="_blank"
             rel="noreferrer"
           >
-            GitHub ↗
+            GitHub
           </a>
 
           <a
@@ -320,7 +345,7 @@ function App() {
             target="_blank"
             rel="noreferrer"
           >
-            LinkedIn ↗
+            LinkedIn
           </a>
 
         </div>
